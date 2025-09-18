@@ -1,0 +1,8 @@
+/* Dynamic theme CSS is loaded at runtime via JavaScript */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@tailwind components;
+@tailwind utilities;
